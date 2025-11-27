@@ -1,0 +1,37 @@
+                                            BOOTSTARP-5
+                                
+                                --> Flex : d-flex, justify-content-center , align-items-center
+                                --> Grid:  Grid must be "container" as a parent inside it "row"div inside it "col"
+                                            --> col it applies in small mobile <576px example:<div class="col-5"> it occipies 5column when we use it it takes equal widht 
+                                            --> col-sm- applies to Lmobile >576px ex: .col-cm-6 it occupies 6colms half of row
+                                            --> col-md- applies to >=768px tablets
+                                            --> col-lg- applies to >= 992px
+                                            --> col-xl- apples to >=1200px
+                                        -->g-1to5 ffor gaps
+                                        -->offset it leaves empty space on the leftside
+                                            If Bootstrap grid has 12 columns:
+
+                                                | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+                                                And you say:
+                                        --> class= col-4 offset-4
+                                                That means:
+                                                Take 4 columns of space for the element
+                                                Leave 4 empty columns on the left
+
+                                                Visualization:
+                                                [ empty 4 ] [ your box 4 ] [ remaining 4 ]
+                                                This pushes your box to the center.
+    -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                            BREAKPOINT
+                                        xs: 0, -->use to mobile
+                                        sm: 576px, --> no use because <=425px is mobile and useful to large fold and mobile lanscape
+                                        md: 768px, -->tablet view
+                                        lg: 992px,  -->Laptop view
+                                        xl: 1200px, --> since use lg the same style will use here
+                                        xxl: 1400px
+                                                            Breakpoint	            Use for
+                                                            col-	                Mobile (default)
+                                                            col-sm-	                Large mobiles + small devices
+                                                            col-md-	                Tablets
+                                                            col-lg-	                Laptops
+                                                            col-xl-                 (optional)	Large desktops / big screens
