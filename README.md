@@ -1,6 +1,6 @@
-###About This Repo
+## 📌 About This Repo
 
-This repository is just a Bootstrap practice space.
-I took a simple Figma UI and recreated it using HTML + Bootstrap 5 to improve my layout, spacing, and responsive design skills.
+This repository is a simple **Bootstrap practice** project.  
+I took a basic **Figma UI design** and recreated it using **HTML + Bootstrap 5** to improve my understanding of layout, spacing, and responsive design.
 
-It’s not a full project — only a practice experiment to learn Bootstrap components and utilities.
+This is not a full project — just a practice experiment to learn and get comfortable with Bootstrap components and utilities.
